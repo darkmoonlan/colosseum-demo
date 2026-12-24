@@ -1,0 +1,13 @@
+© DarK MoonLan. All rights reserved.
+
+This folder holds the official preview of the game «Колизей: Уловка и мрак» / "Colosseum: Sand, Arrow, Lies".
+You may play it in a browser on the page of its author. No other right is given: the code, the pictures, the models,
+the music, the voices and the texts may not be copied, redistributed, modified, published elsewhere or used to train
+machine learning models without a written permission of the author.
+
+Эта папка — официальная ознакомительная версия игры. Играть в неё можно в браузере на странице автора. Копировать,
+распространять, изменять, публиковать в другом месте и использовать для обучения моделей код, картинки, модели, музыку,
+голоса и тексты без письменного разрешения автора нельзя.
+
+Third-party parts keep their own licences: Phaser (MIT), Babylon.js (Apache 2.0), the fonts (OFL, fonts/OFL-*.txt),
+the water textures (3d/water/LICENSE.txt).
