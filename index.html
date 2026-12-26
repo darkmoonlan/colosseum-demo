@@ -69,24 +69,76 @@
       #boot-splash.gone { opacity: 0; }
       #boot-splash .boot-sun { width: 18vmin; height: 18vmin; border-radius: 50%; background: #050203; box-shadow: 0 0 0 0.6vmin #0b0507, 0 0 3vmin 1.4vmin rgba(120, 170, 255, 0.55), 0 0 9vmin 4vmin rgba(70, 110, 220, 0.3); animation: boot-breathe 2.4s ease-in-out infinite; }
       #boot-splash .boot-title { color: #d8b46a; font: 600 3.4vmin Georgia, 'Times New Roman', serif; letter-spacing: 0.2em; text-transform: uppercase; text-align: center; text-shadow: 0 2px 6px #000; padding: 0 4vw; }
+      #boot-splash .boot-sun { position: relative; }
+      #boot-splash .boot-rim { position: absolute; inset: -2vmin; border-radius: 50%; opacity: 0; transition: opacity 0.6s ease; background: conic-gradient(#7cc4ff var(--share, 0%), rgba(60, 100, 160, 0.35) 0); -webkit-mask: radial-gradient(closest-side, transparent calc(100% - 0.7vmin), #000 calc(100% - 0.6vmin)); mask: radial-gradient(closest-side, transparent calc(100% - 0.7vmin), #000 calc(100% - 0.6vmin)); }
+      #boot-splash .boot-rim.on { opacity: 1; }
+      #boot-line { position: absolute; left: 0; right: 0; bottom: 9vh; margin: 0 auto; max-width: 34em; padding: 0 6vw; box-sizing: border-box; color: #cbb79a; font: italic 400 max(14px, 2.4vmin)/1.45 Georgia, 'Times New Roman', serif; text-align: center; text-shadow: 0 1px 4px #000; opacity: 0; transition: opacity 0.5s ease; }
+      #boot-line.on { opacity: 1; }
       @keyframes boot-breathe { 0%, 100% { transform: scale(1); box-shadow: 0 0 0 0.6vmin #0b0507, 0 0 3vmin 1.4vmin rgba(120, 170, 255, 0.55), 0 0 9vmin 4vmin rgba(70, 110, 220, 0.3); } 50% { transform: scale(1.04); box-shadow: 0 0 0 0.6vmin #0b0507, 0 0 4vmin 2vmin rgba(140, 190, 255, 0.7), 0 0 13vmin 6vmin rgba(70, 110, 220, 0.4); } }
       @media (prefers-reduced-motion: reduce) { #boot-splash .boot-sun { animation: none; } }
     </style>
-    <script type="module" crossorigin src="./assets/main-CAVm86QJ.js"></script>
+    <script type="module" crossorigin src="./assets/main-BA-PfbcF.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-hePW80VL.js">
-    <link rel="modulepreload" crossorigin href="./assets/tunnels-BjAsFMBL.js">
-    <link rel="modulepreload" crossorigin href="./assets/LoadProgress-C2EbI5PB.js">
-    <link rel="modulepreload" crossorigin href="./assets/viewPrefs-BafJSQ5x.js">
-    <link rel="modulepreload" crossorigin href="./assets/taleProps-pF5Z-Fqu.js">
-    <link rel="modulepreload" crossorigin href="./assets/wind3d-e6Q6RUuk.js">
+    <link rel="modulepreload" crossorigin href="./assets/tunnels-BVuPeoOe.js">
+    <link rel="modulepreload" crossorigin href="./assets/LoadProgress-DD0d6S0X.js">
+    <link rel="modulepreload" crossorigin href="./assets/viewPrefs-Dfow8BfS.js">
+    <link rel="modulepreload" crossorigin href="./assets/taleProps-5I1SzlMq.js">
+    <link rel="modulepreload" crossorigin href="./assets/wind3d-BumK8djS.js">
     <link rel="stylesheet" crossorigin href="./assets/main-g8UbLYOw.css">
     <link rel="preload" as="font" type="font/ttf" href="./fonts/Alegreya-VF.ttf" crossorigin="">
     <link rel="preload" as="font" type="font/ttf" href="./fonts/Forum-Regular.ttf" crossorigin="">
     <script>if(location.hostname==='darkmoonlan.github.io'&&!/[?&]vk_/.test(location.search)){(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t);a=e.getElementsByTagName(t)[0];k.async=1;k.src=r;a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=115597050','ym');ym(115597050,'init',{webvisor:false,clickmap:false,trackLinks:true,accurateTrackBounce:true});window.visitStep=function(s){ym(115597050,'reachGoal',s);ym(115597050,'params',{step:s})}}</script>
   </head>
   <body>
-    <div id="boot-splash" aria-hidden="true"><div class="boot-sun"></div><div class="boot-title">Колизей: Уловка и мрак</div></div>
+    <script type="application/json" id="boot-data">{"code":[["./assets/main-BA-PfbcF.js",4748330],["./assets/rolldown-runtime-hePW80VL.js",716],["./assets/tunnels-BVuPeoOe.js",36931],["./assets/LoadProgress-DD0d6S0X.js",2086],["./assets/viewPrefs-Dfow8BfS.js",137425],["./assets/taleProps-5I1SzlMq.js",46926],["./assets/wind3d-BumK8djS.js",18091]],"dict":{"ru":[["./assets/ru-CT4e2eCv.js",3447606]],"en":[["./assets/en-CBmn91Pb.js",2465062]],"zh":[["./assets/zh-DuYPoHid.js",2365155]]},"say":{"ru":{"tips":["Пинок — такое же оружие, как меч: столкни врага на шипы.","Поле сражается за того, кто смотрит под ноги.","Расспрашивай людей: любопытный узнаёт больше сильного.","Проигранный бой — ещё не проигранная игра."],"slow":"Связь слабая. Игра всё ещё загружается, не закрывай страницу."},"en":{"tips":["A kick is as much a weapon as a sword: shove your foe onto the spikes.","The field fights for the one who watches their step.","Ask people questions: the curious learn more than the strong.","A lost fight is not yet a lost game."],"slow":"Weak connection. The game is still loading, please keep this page open."},"zh":{"tips":["一脚踹出，不输刀剑：把敌人踢到尖刺上去。","留心脚下的人，连战场都会帮他。","多向人打听：好奇的人，比强壮的人知道得更多。","输了一场，还不算输了全局。"],"slow":"网络不畅。游戏仍在加载，请不要关闭页面。"}}}</script>
+
+    <div id="boot-splash" aria-hidden="true"><div class="boot-sun"><div class="boot-rim"></div></div><div class="boot-title">Колизей: Уловка и мрак</div><div id="boot-line"></div></div>
     <script>try { const q = new URLSearchParams(location.search), d = document.documentElement; let l = q.get('lang'); try { l = l || JSON.parse(localStorage.getItem('colosseum-demo.prefs')).language; } catch {} l = l || (/[?&]vk_/.test(location.search) ? 'ru' : d.dataset.first); if (l && l !== 'ru') { d.lang = l; document.title = document.querySelector('.boot-title').textContent = 'Colosseum: Sand, Arrow, Lies'; } } catch {}</script>
+    <script>
+      (() => {
+        const data = JSON.parse(document.getElementById('boot-data')?.textContent || 'null');
+        const splash = document.getElementById('boot-splash'), line = document.getElementById('boot-line'), rim = document.querySelector('.boot-rim');
+        if (!data) return;
+        const lang = data.say[document.documentElement.lang] ? document.documentElement.lang : 'ru';
+        const say = data.say[lang], dict = data.dict[lang] || [];
+        for (const [href] of dict) document.head.append(Object.assign(document.createElement('link'), { rel: 'modulepreload', crossOrigin: '', href }));
+        // The rim: what has arrived of the start files, by weight; between two of them it creeps on through most of the next one.
+        const left = new Map([...data.code, ...dict].map(([url, bytes]) => [url.split('/').pop(), bytes]));
+        const total = [...left.values()].reduce((a, b) => a + b, 0);
+        const start = performance.now();
+        let got = 0, moved = start, shown = 0, said = -1, slow = false;
+        const arrive = (entries) => {
+          for (const e of entries) {
+            const name = e.name.split(/[?#]/)[0].split('/').pop();
+            if (!left.has(name)) continue;
+            got += left.get(name);
+            left.delete(name);
+            moved = performance.now();
+          }
+        };
+        try { new PerformanceObserver((l) => arrive(l.getEntries())).observe({ type: 'resource', buffered: true }); } catch {}
+        const tell = (text) => {
+          line.classList.remove('on');
+          setTimeout(() => { line.textContent = text; line.classList.add('on'); }, line.textContent ? 500 : 0);
+        };
+        window.bootSlow = () => { if (!slow) { slow = true; tell(say.slow); } };
+        const timer = setInterval(() => {
+          if (!splash.isConnected || splash.classList.contains('gone')) return clearInterval(timer);
+          const now = performance.now();
+          if (total > 0) {
+            const next = Math.max(0, ...left.values());
+            const goal = (got + next * 0.8 * (1 - Math.exp((moved - now) / 6000))) / total;
+            shown += (Math.max(shown, goal) - shown) * 0.12;
+            rim.style.setProperty('--share', `${(shown * 100).toFixed(2)}%`);
+            rim.classList.add('on');
+            if (left.size > 0 && now - moved > 25000) window.bootSlow();
+            else if (slow && now - moved < 1000) { slow = false; said = -1; }
+          }
+          const turn = Math.floor((now - start - 3000) / 5000);
+          if (!slow && turn >= 0 && turn !== said && say.tips.length > 0) tell(say.tips[(said = turn) % say.tips.length]);
+        }, 50);
+      })();
+    </script>
     <div id="game"></div>
   </body>
 </html>
