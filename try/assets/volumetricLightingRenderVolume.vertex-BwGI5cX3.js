@@ -1,0 +1,4 @@
+import{t as e}from"./shaderStore-Dl_PcBDS.js";import{t}from"./sceneVertexDeclaration-BQC6Q5PT.js";import{t as n}from"./meshVertexDeclaration-CPJ4HIsg.js";import{t as r}from"./sceneUboDeclaration-CzdmRnUn.js";import{t as i}from"./meshUboDeclaration-DPSkJLES.js";var a=`volumetricLightingRenderVolumeVertexShader`,o=`#include<__decl__sceneVertex>
+#include<__decl__meshVertex>
+attribute vec3 position;varying vec4 vWorldPos;void main(void) {vec4 worldPos=world*vec4(position,1.0);vWorldPos=worldPos;gl_Position=viewProjection*worldPos;}
+`;e.ShadersStore[a]||(e.ShadersStore[a]=o);var s=[t,r,n,i];for(let t of s)e.IncludesShadersStore[t.name]||(e.IncludesShadersStore[t.name]=t.shader);var c={name:a,shader:o};export{c as volumetricLightingRenderVolumeVertexShader};
